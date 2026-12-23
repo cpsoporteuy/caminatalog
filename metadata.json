@@ -1,0 +1,6 @@
+{
+  "name": "CaminataLog",
+  "description": "Registra tus caminatas y pasos en segundo plano con pantalla apagada, metas personales, animaciones de logro, gráficas de progreso y exportación CSV local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

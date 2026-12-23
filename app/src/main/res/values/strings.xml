@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">CaminataLog</string>
+    <string name="nav_walk">Caminar</string>
+    <string name="nav_charts">Gráficas</string>
+    <string name="nav_history">Registro</string>
+
+    <string name="notification_channel_name">Seguimiento de caminata</string>
+    <string name="notification_channel_desc">Muestra tus pasos en vivo mientras caminas, incluso con la pantalla apagada.</string>
+    <string name="notification_milestone_channel_name">Logros y metas</string>
+    <string name="notification_milestone_channel_desc">Avisos motivacionales cuando alcanzas hitos de tu meta de pasos.</string>
+    <string name="notification_action_stop">Finalizar</string>
+
+    <string name="walk_start">Iniciar caminata</string>
+    <string name="walk_stop">Finalizar caminata</string>
+    <string name="walk_active_screen_off">Activo en segundo plano · Funciona con pantalla apagada</string>
+    <string name="walk_goal_edit">Configurar metas</string>
+    <string name="walk_steps_label">pasos</string>
+    <string name="walk_goal_of">de %1$s pasos</string>
+    <string name="walk_daily_progress">Progreso de hoy</string>
+
+    <string name="export_csv">Exportar CSV</string>
+    <string name="share_csv">Compartir</string>
+    <string name="share_summary">Resumen</string>
+
+    <string name="cd_goal_settings">Configurar metas personales</string>
+    <string name="cd_hero_banner">Ilustración de sendero al amanecer</string>
+    <string name="cd_delete_walk">Eliminar caminata</string>
+    <string name="cd_edit_note">Editar nota de caminata</string>
+    <string name="cd_step_ring">Indicador circular de progreso de pasos</string>
+</resources>
